@@ -21,7 +21,7 @@ export const Header = () => {
         <button className="btn-header-action" title="Toggle Theme">
           <Moon size={16} />
         </button>
-        
+
         <button className="btn-header-action" onClick={handleNewChat}>
           <Plus size={16} />
           New Chat
@@ -29,7 +29,7 @@ export const Header = () => {
 
         <button className="btn-header-action btn-sparkle" onClick={() => setIsAnalyticsOpen(true)}>
           <Sparkles size={16} />
-          Data Analytics
+          {/* Data Analytics */}
         </button>
       </div>
     </header>
